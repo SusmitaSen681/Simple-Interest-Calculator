@@ -1,16 +1,20 @@
-# simple_interest_calculator
+# Simple Interest Calculator
 
-A new Flutter project.
+One of my first Flutter apps. Enter the principal, rate and term, and it shows the interest and the total amount.
 
-## Getting Started
+- Checks for empty fields
+- Rupees, Dollar or Others as the currency
+- Light and dark theme switch
 
-This project is a starting point for a Flutter application.
+Everything is in `lib/main.dart`, which makes it an easy first Flutter project to read.
 
-A few resources to get you started if this is your first Flutter project:
+## Run it
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+```bash
+git clone https://github.com/SusmitaSen681/Simple-Interest-Calculator.git
+cd Simple-Interest-Calculator
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This was written for an older Flutter 2 release. On a recent SDK, `RaisedButton` needs to become `ElevatedButton`.
